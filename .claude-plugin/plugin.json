@@ -1,0 +1,8 @@
+{
+  "name": "ecc-dropdown",
+  "version": "0.1.0",
+  "description": "Dropdown über dem Prompt zum Ein- und Ausschalten von ECC",
+  "author": { "name": "hallo704" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

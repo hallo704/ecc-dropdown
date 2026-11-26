@@ -1,0 +1,15 @@
+{
+  "name": "ecc-dropdown",
+  "owner": { "name": "hallo704" },
+  "metadata": {
+    "description": "Dropdown über dem Prompt zum Ein- und Ausschalten von ECC"
+  },
+  "plugins": [
+    {
+      "name": "ecc-dropdown",
+      "source": "./",
+      "description": "Dropdown zum Ein- und Ausschalten von ECC",
+      "version": "0.1.0"
+    }
+  ]
+}
